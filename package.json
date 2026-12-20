@@ -1,0 +1,13 @@
+{
+  "name": "vibecheck",
+  "version": "1.0.0",
+  "description": "Safety check for AI-generated code changes: secrets, broken imports, debug leftovers.",
+  "type": "module",
+  "bin": { "vibecheck": "./bin/vibecheck.js" },
+  "main": "./src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["vibecoding", "safety", "git", "secrets", "cli"],
+  "author": "23wl",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
